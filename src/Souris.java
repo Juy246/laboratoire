@@ -48,9 +48,8 @@ public class Souris {
     }
 
     public void evolue() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'evolue'");
+        if (age < esperanceVie) {
+            vieillir();
+        }
     }
-
-
 }
