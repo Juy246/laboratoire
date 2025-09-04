@@ -1,10 +1,14 @@
 
 public class Souris {
+
     private int age;
     private int poids;
     private String couleur;
     private int esperanceVie;
     private boolean clonee;
+
+    public static int age_DEFAULT = 0;
+    public static int ESPERANCE_VIE_DEFAULT = 36;
 
     public Souris(int age, int poids, String couleur, int esperanceVie) {
         this.age = age;
@@ -14,6 +18,18 @@ public class Souris {
         this.clonee = false;
         System.out.println("Une nouvelle souris!");
     }
+
+    
+
+    public Souris(Souris souris) {
+        this.age = 0;
+        this.poids = souris.poids;
+        this.couleur = souris.couleur;
+        this.esperanceVie = (int) (souris.esperanceVie * 0.8);
+        this.clonee = true;
+        System.out.println("Clone d'une souris!");
+    }
+
 
 
     public void vieillir() {
