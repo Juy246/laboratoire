@@ -1,10 +1,20 @@
 
 public class Souris {
+    private int age;
+    private int poids;
+    private String couleur;
+    private int esperanceVie;
+    private boolean clonee;
 
-    public Souris(int i, String string, int j) {
-        //TODO Auto-generated constructor stub
-        
+    public Souris(int age, int poids, String couleur, int esperanceVie) {
+        this.age = age;
+        this.poids = poids;
+        this.couleur = couleur;
+        this.esperanceVie = esperanceVie;
+        this.clonee = false;
+        System.out.println("Une nouvelle souris!");
     }
+
 
     public void vieillir() {
         // TODO Auto-generated method stub
