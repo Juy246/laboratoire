@@ -37,9 +37,14 @@ public class Souris {
         return message + " de " + this.age + " mois et pesant " + this.poids + " grammes.";
     }
 
-    public void vieillir() {
-        // TODO Auto-generated method stub
-        throw new UnsupportedOperationException("Unimplemented method 'vieillir'");
+    public int vieillir() {
+        age ++;
+        
+        if (clonee && age > esperanceVie / 2) {
+            couleur = "verte";
+        }
+
+        return age;
     }
 
     public void evolue() {
