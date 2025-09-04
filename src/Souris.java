@@ -19,8 +19,6 @@ public class Souris {
         System.out.println("Une nouvelle souris!");
     }
 
-    
-
     public Souris(Souris souris) {
         this.age = 0;
         this.poids = souris.poids;
@@ -30,7 +28,14 @@ public class Souris {
         System.out.println("Clone d'une souris!");
     }
 
-
+    public String toString() {
+        String message = "Une souris " + this.couleur;
+        if (this.clonee) {
+            message += ", clonée";
+            return message;
+        }
+        return message + " de " + this.age + " mois et pesant " + this.poids + " grammes.";
+    }
 
     public void vieillir() {
         // TODO Auto-generated method stub
