@@ -8,7 +8,16 @@ public class Souris {
     private boolean clonee;
 
     public static int age_DEFAULT = 0;
-    public static int ESPERANCE_VIE_DEFAULT = 36;
+    public static final int ESPERANCE_VIE_DEFAULT = 36;
+
+    public Souris(int age, int poids, String couleur) {
+        this.age = age;
+        this.poids = poids;
+        this.couleur = couleur;
+        this.clonee = false;
+        this.esperanceVie = ESPERANCE_VIE_DEFAULT;
+        System.out.println("Une nouvelle souris!");
+    }
 
     public Souris(int age, int poids, String couleur, int esperanceVie) {
         this.age = age;
@@ -31,14 +40,13 @@ public class Souris {
     public String toString() {
         String message = "Une souris " + this.couleur;
         if (this.clonee) {
-            message += ", clonée";
-            return message;
+            message += ", clonée,";
         }
         return message + " de " + this.age + " mois et pesant " + this.poids + " grammes.";
     }
 
     public int vieillir() {
-        age ++;
+        this.age++;
         
         if (clonee && age > esperanceVie / 2) {
             couleur = "verte";
@@ -48,7 +56,7 @@ public class Souris {
     }
 
     public void evolue() {
-        if (age < esperanceVie) {
+        while (this.age < esperanceVie) {
             vieillir();
         }
     }
