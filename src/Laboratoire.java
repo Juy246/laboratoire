@@ -1,8 +1,8 @@
 public class Laboratoire {
    public static void main(String[] args) {
         
-        Souris s1 = new Souris(50, "blanche", 2);
-        Souris s2 = new Souris(45, "grise", 0);
+        Souris s1 = new Souris(0, 50, "blanche", 2);
+        Souris s2 = new Souris(0, 45, "grise", 0);
         Souris s3 = new Souris(s2);
         
         System.out.println(s1);
